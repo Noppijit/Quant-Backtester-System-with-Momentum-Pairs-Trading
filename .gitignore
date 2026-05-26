@@ -1,0 +1,13 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Virtual Environments
+venv/
+env/
+
+# Environment Variables (ไฟล์เก็บความลับ)
+.env
+
+# Data files (ป้องกันการอัปโหลดไฟล์ข้อมูลขนาดใหญ่)
+data/*.csv
